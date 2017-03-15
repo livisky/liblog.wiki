@@ -26,7 +26,7 @@
 >添加静态资源一键打包功能(html,css,javascript) gulp配置<br/>
 >添加开发和生产运行模式
 
-### Liblogv1.0
+### Liblogv1.0 版本
 
 >1. 一键导入Markdown文章
 >2. 文章评论
